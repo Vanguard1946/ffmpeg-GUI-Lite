@@ -50,4 +50,11 @@ Make sure both `ffmpeg.exe` and `ffprobe.exe` are on your `PATH`. Run this comma
 
 The tests cover batch conversion, file name collisions, video merging, and cancellation. They generate sample media, screenshots, and temporary settings under `test`. Keep these files out of commits.
 
+## Contributors
+
+| Contributor | Contributions |
+| --- | --- |
+| [Vanguard1946](https://github.com/Vanguard1946) | Created and maintains the project, defines feature requirements, and tests the app in everyday use. |
+| [OpenAI Codex](https://openai.com/codex/) (AI coding assistant) | Helped design the interface, implement features, debug the app, and run automated tests. |
+
 This project is an independent front end and is not affiliated with the FFmpeg project.

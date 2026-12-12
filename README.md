@@ -44,4 +44,11 @@ A portable Windows GUI for FFmpeg and ffprobe. Drag in files to batch-convert me
 
 测试会生成音视频样本、窗口截图和临时配置，验证批量转换、重名保护、视频合并与取消等行为。这些产物写入 test 目录，不应提交。
 
+## 贡献者
+
+| 贡献者 | 主要贡献 |
+| --- | --- |
+| [Vanguard1946](https://github.com/Vanguard1946) | 发起并维护项目，确定功能需求，测试实际使用效果。 |
+| [OpenAI Codex](https://openai.com/codex/)（AI 编程助手） | 协助设计界面、编写代码、调试并进行自动化测试。 |
+
 本项目是独立开发的图形前端，与 FFmpeg 官方项目无隶属关系。

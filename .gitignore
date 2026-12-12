@@ -1,0 +1,54 @@
+# 本地设置、工具和构建产物
+settings.xml
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.tmp
+.light-*
+/src/app.ico
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+Thumbs.db
+Desktop.ini
+
+# 只发布便携目录中的说明，排除用户的工具、转换结果和配置
+/portable/*
+!/portable/使用说明.txt
+
+# 自测会生成路径截图、配置、音视频和结果目录
+/test/*
+!/test/Check.cs
+!/test/run.ps1
+
+# 截图需逐张确认后再列入白名单
+*.png
+!/docs/main.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.ts
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.ffconcat
